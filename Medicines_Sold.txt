@@ -1,0 +1,28 @@
+MEDICINE BUYERS DETAILS:
+
+
+BUYER: Jalees
+
+************************
+NOVEX
+9mg
+Your bill is Rs550 /-
+************************
+	
+
+BUYER: Jalees
+
+************************
+CALAMOX
+50mg
+Your bill is Rs300 /-
+************************
+	
+
+BUYER: Jalees
+
+************************
+ZURIG
+80mg
+Your bill is Rs600 /-
+************************

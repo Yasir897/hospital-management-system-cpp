@@ -1,0 +1,23 @@
+*******************DOCTORS EQUIPMENT DETAILS************************
+
+
+1.  Equipment Name: Injections
+    Equipment Available Quantity: 1000 Available
+    Equipment Price: Rs.40 per Injection
+
+2.  Equipment Name: Thermometer
+    Equipment Available Quantity: 700 Available
+    Equipment Price: Rs.250 per Thermometer
+
+3.  Equipment Name: Surgical Scissors
+    Equipment Available Quantity: 700 Available
+    Equipment Price: Rs.100 per Scissor
+
+4.  Equipment Name: Stethoscope
+    Equipment Available Quantity: 300 Available
+    Equipment Price: Rs.500 per Stethoscope
+
+5.  Equipment Name: Bandages
+    Equipment Available Quantity: 900 Available
+    Equipment Price: Rs.150 per Bandage
+

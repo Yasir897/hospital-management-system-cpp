@@ -11,9 +11,9 @@ A comprehensive console-based **Hospital Management System** built in **C++** wi
 - **Equipment** — hospital equipment inventory & sales
 - **Lab reports**, **rooms**, **feedback** and **receipts**
 - **Admin login** (credentials stored in a file)
-- **File handling** — all records saved to / loaded from `.txt` files so data persists between runs
+- **File handling** — all records are saved to / loaded from `.txt` files so data **persists between runs** (the program reads its data back from these files on startup)
 
-> ℹ️ The `.txt` data files are generated automatically when you run the program. (Sample records containing personal data were intentionally **not** committed for privacy.)
+> ℹ️ The included `.txt` files are the project's **sample data** that the program reads from and writes to. Any personal details (CNIC / phone numbers) have been replaced with **dummy values** for privacy.
 
 ## 🛠️ Tech
 - **Language:** C++

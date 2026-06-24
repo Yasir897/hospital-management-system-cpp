@@ -1,0 +1,62 @@
+****************AVAILABLE MEDICINES***************
+
+
+1)   Name: Panadol 
+     Dosage: 500mg  
+     Company: GlaxoSmithKline 
+     Price: 420 
+====================================================================
+
+2)   Name: Novex 
+     Dosage: 9mg  
+     Company: Getz Pharma (Private) Limited 
+     Price: 550 
+=====================================================================
+
+3)   Name: Wymox 
+     Dosage: 25mg
+     Company: Abbott Laboratories Pakistan Limited 
+     Price: 450 
+======================================================================
+
+4)   Name: Augmentin 
+     Dosage: 500mg  
+     Company: Sami Pharmaceutical (Private) Limited 
+     Price: 300 
+======================================================================
+
+5)   Name: Calamox 
+     Dosage: 50mg  
+     Company: The Searle Company Limited 
+     Price: 300 
+======================================================================
+
+6)   Name: Velosef 
+     Dosage: 500mg  
+     Company: Hilton Pharma (Private) Limited 
+     Price: 360 
+======================================================================
+
+7)   Name: Cefspan 
+     Dosage: 200mg  
+     Company: GlaxoSmithKline 
+      Price: 400 
+======================================================================
+
+8)   Name: Tramadol 
+     Dosage: 500mg  
+     Company: Ferozsons Laboratories 
+     Price: 850 
+======================================================================
+
+9)   Name: Ponstan 
+     Dosage: 500mg  
+     Company: Ferozsons Laboratories 
+     Price: 500 
+======================================================================
+
+10)  Name: Zurig 
+     Dosage: 80mg  
+     Company: Abbott Laboratories Pakistan Limited 
+     Price: 600 
+======================================================================

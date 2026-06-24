@@ -1,0 +1,35 @@
+EMERGENCY PATIENTS RECEIPTS:	
+
+
+PATIENT NAME: Jalees
+======
+ID: 101
+ADDRESS: dha
+CNIC NUMBER: 35202
+CONTACT NUMBER: 232323
+REPORT TIME: 12
+Case: kidney
+Treatment Performed By: Dr. Abdullah Javaid
+
+|-------------------------------------|
+|     Doctor's Fees = 5000            |
+|     Room Charges = 1500             |
+|     Total bill paid = Rs /- 5500   |
+|-------------------------------------|
+	
+
+PATIENT NAME: Jalees
+======
+ID: 1000
+ADDRESS: dha
+CNIC NUMBER: 4545445
+CONTACT NUMBER: 0202002
+REPORT TIME: 10
+Case: eye
+Treatment Performed By:  Dr. Dania Aamir
+
+|-------------------------------------|
+|     Doctor's Fees = 5000            |
+|     Room Charges = 1500             |
+|     Total bill paid = Rs /- 6500   |
+|-------------------------------------|

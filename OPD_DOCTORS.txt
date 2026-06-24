@@ -1,0 +1,22 @@
+DOCTORS AVAILABLE for OPD: 
+
+1)   Name: Dr.Tayyab Javed
+     Fees: Rs5000 
+     Specialization: Child Specialist
+     Years of Experience: 5 Years
+     Timings: 1PM to 5PM
+                
+2)   Name: Dr. Anwar Maqsood
+     Fees: Rs5000
+     Specialization: Disease Specialist
+     Years of Experience: 7 Years
+     Timings: 5PM to 8PM
+               
+3)   Name: Dr.Iftikhar Shaikh
+     Fees: Rs6500
+     Specialization: Dermatologist
+     Years of Experience: 6 Years
+     Timings: 8PM to 11PM
+    
+                
+      
